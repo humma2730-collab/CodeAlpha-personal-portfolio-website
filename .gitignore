@@ -1,0 +1,80 @@
+# ==========================================
+# Personal Portfolio Website - Git Ignore
+# ==========================================
+
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Operating System Files
+
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary Files
+
+
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*.swo
+
+# Node / JavaScript
+
+
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Environment Variables
+
+
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Build / Distribution
+
+
+dist/
+build/
+.cache/
+
+
+# Python
+
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+
+# Jupyter Notebook
+
+.ipynb_checkpoints/
+
+# OS / Editor Backup
+
+*~
+*.orig
+
+# Local Development Files
+
+
+*.local
+# Debug Files
+
+npm-debug.log
+yarn-debug.log
+yarn-error.log
