@@ -1,0 +1,81 @@
+/*Fade Up*/
+
+@keyframes fadeUp{
+0%{
+opacity:0;
+transform:translateY(40px);
+}
+100%{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/*Float*/
+
+@keyframes floating{
+0%{
+transform:translateY(0);
+}
+50%{
+transform:translateY(-15px);
+}
+100%{
+transform:translateY(0);
+}
+}
+/*Zoom*/
+
+@keyframes zoomIn{
+0%{
+transform:scale(.8);
+opacity:0;
+}
+100%{
+transform:scale(1);
+opacity:1;
+}
+}
+/*Left*/
+
+@keyframes fadeLeft{
+0%{
+opacity:0;
+transform:translateX(-60px);
+}
+100%{
+opacity:1;
+transform:translateX(0);
+}
+}
+
+/*Right*/
+@keyframes fadeRight{
+0%{
+opacity:0;
+transform:translateX(60px);
+}
+100%{
+opacity:1;
+transform:translateX(0);
+}
+}
+/*Apply*/
+
+.home-content{
+animation:fadeLeft 1s ease;
+}
+.home-image img{
+animation:floating 4s infinite ease-in-out;
+}
+.about-image{
+animation:zoomIn 1s ease;
+}
+.about-content{
+animation:fadeRight 1s ease;
+}
+.skill-card,
+.service-card,
+.project-card{
+animation:fadeUp .8s ease;
+}
